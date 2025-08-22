@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+e2e_env/
+
+# pytest cache
+.cache/
+
+# Test reports
+*.html
+*.xml
+
+# IDE/editor files
+.vscode/
+.idea/
+.DS_Store
+
+# virtural env
+news-please-e2e-tests
